@@ -42,6 +42,6 @@ I build with Claude Code: the code gets written fast, but the responsibility for
 ## Let's talk
 
 Have a website, a business tool or a prototype to take to production?
-**[Book a free 30-minute call](https://serraogiovanni.it/en/)** · [LinkedIn](https://www.linkedin.com/in/giovanni-serrao/) · info@serraogiovanni.it
+**[Book a free 30-minute call](https://serraogiovanni.it/en/)** · Website: [English](https://serraogiovanni.it/en/) · [Italiano](https://serraogiovanni.it/) · [LinkedIn](https://www.linkedin.com/in/giovanni-serrao/) · info@serraogiovanni.it
 
 <sub>Most of my work lives in private company and client repositories.</sub>
