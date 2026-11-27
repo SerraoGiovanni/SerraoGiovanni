@@ -10,13 +10,13 @@ Software engineer based in Italy. I design and build software from architecture 
 
 ## Selected work
 
-**AI products — RedBing**
+### AI products — RedBing
 AI assistants that answer from an organization's own documents (RAG), AI agents running 24/7 inside real products, document AI that turns scanned paperwork into structured data, a veterinary software suite and multi-tenant SaaS platforms with online payments and integrations.
 
-**Bank credit platform — GFT Italia**
+### Bank credit platform — GFT Italia
 Java 17 / Spring Boot 3 microservices deciding who gets a credit line, mortgage or loan, and on which terms. Kafka between services for high volumes, CI/CD with GitLab and Jenkins, observability on Kibana.
 
-**Laboratory software — Prometeo**
+### Laboratory software — Prometeo
 Integration of laboratory analysers with clinical software through healthcare protocols (HL7, FHIR): 24/7 services, audit trails, GAMP 5.
 
 ## Tech stack
